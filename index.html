@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do App by Parshvi Goyal</title>
+  <meta name="description" content="A to-do list that remembers your tasks: due dates, overdue labels, filters, editing and undo. Built with HTML, CSS and JavaScript.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="todo.css">
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+  <header>
+    <h1>To-Do</h1>
+    <p class="sub" id="summary">Plan the day, one task at a time.</p>
+  </header>
+
+  <main class="card">
+    <form id="add-form" class="add" autocomplete="off">
+      <label class="sr" for="todo-input">New task</label>
+      <input id="todo-input" type="text" placeholder="What needs doing?" maxlength="120">
+      <label class="sr" for="todo-date">Due date</label>
+      <input id="todo-date" type="date">
+      <button class="btn-todo" type="submit">Add</button>
+    </form>
+    <p class="hint" id="hint" aria-live="polite"></p>
+
+    <div class="bar">
+      <div class="filters" role="tablist" aria-label="Show">
+        <button role="tab" data-filter="all" aria-selected="true">All</button>
+        <button role="tab" data-filter="active" aria-selected="false">To do</button>
+        <button role="tab" data-filter="done" aria-selected="false">Done</button>
+      </div>
+      <button class="link" id="clear-done" type="button">Clear done</button>
+    </div>
+
+    <ul class="todo-container" id="list" aria-live="polite"></ul>
+  </main>
+
+  <p class="foot">A mini project by Parshvi Goyal · <a href="https://github.com/parshvigoyal/to-do-app-parshvi">Source</a> · <a href="https://parshvigoyal.github.io/parshvi-portfolio/">Portfolio</a></p>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="todo.js"></script>
+</body>
+</html>
