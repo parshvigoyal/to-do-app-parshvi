@@ -1,94 +1,56 @@
-# ✅ To-Do App ✨📝
+# ✅ To-Do App
 
 **▶ Try it live:** [parshvigoyal.github.io/to-do-app-parshvi](https://parshvigoyal.github.io/to-do-app-parshvi/)
 
-
-Hi everyone 👋🌸  
-
-This is a simple and beautiful **To-Do App** built using **HTML, CSS, and JavaScript** 💻⚡  
-I created this project to practice frontend development concepts and improve my JavaScript skills 🚀✨
-
-This app helps users manage daily tasks easily by adding and deleting todos 📋💡
+A to-do list that remembers, built with **HTML, CSS and JavaScript**. I first built it to practise DOM updates; it now saves your tasks, tracks due dates and lets you undo mistakes.
 
 ---
 
-## ✨ Latest update
+## ✨ Features
 
-- 💾 Tasks are saved in your browser, so they're still there after a refresh
+- 💾 Tasks are saved in your browser (`localStorage`), so they're still there after a refresh
 - ✔️ Tick tasks off, then filter by **All / To do / Done**
 - ⏰ Due dates show **Today**, **Tomorrow** or **Overdue**
-- ✏️ Double-click a task to edit it; deleting has an **Undo**
+- ✏️ Double-click a task to edit it
+- ↩️ Deleting a task shows an **Undo** button
+- 🧹 "Clear done" removes finished tasks in one go
 - 🚫 Empty tasks can't be added
-- 🌌 New galaxy look that works on phones too
+- 📱 Galaxy-themed design that works on phones
 
 ---
 
-# 🌟 About The Project
+## 🛠 Tech Stack
 
-The To-Do App allows users to:
-
-✅ Add tasks  
-📅 Select due dates  
-🗑 Delete completed tasks  
-📋 View all tasks dynamically  
-
-This project helped me understand how real-time DOM updates work using JavaScript ⚡
+- 🌐 HTML5
+- 🎨 CSS3
+- ⚡ JavaScript (no libraries) with `localStorage`
 
 ---
 
-# 🛠 Tech Stack
+## 🗂 Project structure
 
-- 🌐 HTML5  
-- 🎨 CSS3  
-- ⚡ JavaScript  
+```
+index.html   the app
+todo.css     styles
+todo.js      state, saving, filters, editing and undo
+todo.html    redirects to index.html (old link)
+```
 
----
+## ▶️ Run it locally
 
-# ✨ Features
-
-✅ Add new tasks instantly  
-✅ Date selection feature 📅  
-✅ Delete tasks dynamically 🗑  
-✅ Responsive grid layout 📱  
-✅ Beginner-friendly code structure 💻  
-✅ Clean and modern UI 🎨  
+Download or clone the repo and open `index.html` in your browser.
 
 ---
 
-# 📚 What I Learned
+## 📚 What I learned
 
-Through this project, I learned:
-
-- 🧠 JavaScript DOM Manipulation  
-- 🎯 Event handling using buttons  
-- 📦 Arrays and objects in JavaScript  
-- 🔄 Dynamic HTML rendering  
-- 🎨 CSS Grid layout  
-- 💡 Updating UI using JavaScript  
-
-This project improved my confidence in frontend development and JavaScript basics 🚀🔥
+- 🧠 Keeping app state in an array of objects and re-rendering from it
+- 💾 Saving and loading that state with `localStorage`
+- 🎯 Handling submit, click, double-click and keyboard events
+- 📅 Working with dates to label tasks as due today, tomorrow or overdue
 
 ---
 
-# 🚀 Future Improvements
+## 👩‍💻 Author
 
-✨ Add Local Storage support  
-🌙 Dark mode  
-✏ Edit tasks feature  
-📱 Better responsive design  
-✅ Mark tasks as completed  
-
----
-
-# 👩‍💻 Author
-
-## 🌸 Parshvi Goyal
-
-🔗 GitHub Profile:  
-https://github.com/parshvigoyal
-
----
-
-# 💫 Thank You For Visiting
-
-If you like this project, feel free to ⭐ the repository and support my learning journey 🚀✨
+**Parshvi Goyal** · [Portfolio](https://parshvigoyal.github.io/parshvi-portfolio/) · [GitHub](https://github.com/parshvigoyal)
